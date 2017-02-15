@@ -4,6 +4,7 @@ Nous ferons de notre mieux pour mettre quelques explications ici... en francais.
 Mais n'hesitez pas a regarder également : 
 
 * Les README de chaque projets de https://github.com/sifrproject
+* La documentation d'AgroPortal : https://github.com/agroportal/documentation/wiki
 * La documentation de l'API : http://data.bioportal.lirmm.fr/documentation qui correspond principalement à la documentation fournie par le NCBO BioPortal
 * Les Releases notes : https://github.com/sifrproject/bioportal_web_ui/wiki/SIFR-BioPortal-release-notes
 * Les papiers mentionnés à la fin des Release notes
